@@ -1,0 +1,18 @@
+{
+	"name": "dummy-comments-block/dummy-comments",
+	"version": "1.0.0",
+	"title": "Dummy Comments",
+	"description": "Display dummy comments with core blocks via REST API",
+	"category": "widgets",
+	"icon": "admin-comments",
+	"apiVersion": 3,
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"title": { "type": "string", "default": "" }
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./index.css",	
+	"textdomain" : "dummy-comments"
+}

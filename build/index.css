@@ -1,0 +1,51 @@
+/*!*******************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./src/index.css ***!
+  \*******************************************************************************************************************************************************************/
+/* Dummy Comments Block Styles */
+.wp-block-itthinx-dummy-comments {
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+.dummy-comments {
+	list-style: none;
+	padding: 0;
+}
+
+.comment {
+	background: #f9fafb;
+	padding: 1rem;
+	border-radius: 0.5rem;
+	margin-bottom: 1rem;
+}
+
+.wp-block-image.comment-avatar img {
+	border-radius: 50%;
+	width: 48px;
+	height: 48px;
+}
+
+.comment-content {
+	padding-left: 1rem;
+}
+
+.comment-author, .comment-date, .comment-excerpt {
+	display: inline-block;
+}
+
+.comment-author, .comment-date {
+	color: #4b5563;
+}
+
+.comment-excerpt {
+	display: block;
+	margin-top: 0.5rem;
+	color: #4b5563;
+}
+
+.dummy-comments-heading {
+	font-size: 1.5rem;
+	margin-bottom: 1rem;
+}
+
+/*# sourceMappingURL=index.css.map*/
